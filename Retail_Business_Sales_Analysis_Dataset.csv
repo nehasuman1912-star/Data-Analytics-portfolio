@@ -1,0 +1,301 @@
+Order_ID,Order_Date,Customer_ID,Customer_Name,Region,City,Category,Product,Quantity,Unit_Price_INR,Discount_Rate,Unit_Cost_INR,Payment_Mode,Order_Status
+ORD0001,2025-04-02,C001,Ananya Sharma,East,Bhubaneswar,Home & Kitchen,Storage Box,5,700,0.0,390,Cash,Delivered
+ORD0002,2025-09-29,C048,Arjun Verma,South,Hyderabad,Home & Kitchen,Water Bottle,1,450,0.15,210,UPI,Delivered
+ORD0003,2025-05-04,C040,Meera Singh,South,Bengaluru,Electronics,Keyboard,5,950,0.0,570,Net Banking,Delivered
+ORD0004,2025-09-01,C017,Kabir Singh,South,Hyderabad,Electronics,USB Drive,5,550,0.0,290,Net Banking,Delivered
+ORD0005,2025-12-10,C026,Diya Kumar,East,Kolkata,Home & Kitchen,Table Lamp,3,1250,0.1,760,Net Banking,Delivered
+ORD0006,2025-01-11,C029,Ishaan Roy,North,Jaipur,Electronics,Bluetooth Speaker,5,1800,0.15,1120,Card,Delivered
+ORD0007,2025-01-17,C008,Ananya Verma,South,Bengaluru,Electronics,Wireless Mouse,3,650,0.0,360,Cash,Delivered
+ORD0008,2025-10-20,C070,Kabir Kumar,South,Hyderabad,Stationery,Office Chair,5,5200,0.1,3650,Net Banking,Delivered
+ORD0009,2025-08-09,C013,Priya Das,North,Chandigarh,Stationery,Office Chair,3,5200,0.1,3650,UPI,Delivered
+ORD0010,2025-05-08,C052,Meera Das,East,Patna,Electronics,Wireless Mouse,2,650,0.0,360,Card,Delivered
+ORD0011,2025-02-08,C036,Priya Roy,West,Mumbai,Stationery,Office Chair,4,5200,0.15,3650,UPI,Delivered
+ORD0012,2025-09-04,C022,Ananya Singh,West,Pune,Electronics,Bluetooth Speaker,2,1800,0.1,1120,Card,Cancelled
+ORD0013,2025-05-27,C050,Aarav Verma,East,Kolkata,Stationery,Notebook Pack,4,300,0.2,145,Net Banking,Returned
+ORD0014,2025-10-24,C038,Ishaan Das,South,Bengaluru,Home & Kitchen,Water Bottle,5,450,0.0,210,UPI,Delivered
+ORD0015,2025-09-18,C062,Sana Das,South,Bengaluru,Electronics,USB Drive,1,550,0.0,290,UPI,Delivered
+ORD0016,2025-11-01,C016,Rohan Gupta,South,Hyderabad,Home & Kitchen,Storage Box,1,700,0.15,390,Cash,Delivered
+ORD0017,2025-07-22,C041,Priya Gupta,South,Chennai,Fashion,Jeans,2,1800,0.2,900,Net Banking,Delivered
+ORD0018,2025-10-16,C002,Ishaan Verma,West,Ahmedabad,Fashion,Casual Shirt,1,1100,0.0,520,Cash,Delivered
+ORD0019,2025-05-26,C009,Priya Kumar,South,Chennai,Home & Kitchen,Cookware Set,2,2200,0.1,1420,Cash,Delivered
+ORD0020,2025-05-16,C039,Meera Verma,North,Delhi,Electronics,USB Drive,1,550,0.0,290,Card,Delivered
+ORD0021,2025-06-25,C078,Ishaan Roy,South,Hyderabad,Fashion,Sneakers,2,2400,0.2,1380,Cash,Delivered
+ORD0022,2025-08-05,C007,Aarav Sharma,North,Chandigarh,Stationery,Desk Organizer,3,650,0.0,310,Card,Delivered
+ORD0023,2025-01-05,C057,Diya Verma,West,Ahmedabad,Fashion,Jeans,1,1800,0.0,900,Card,Cancelled
+ORD0024,2025-03-07,C075,Aarav Gupta,South,Chennai,Electronics,Keyboard,1,950,0.05,570,UPI,Delivered
+ORD0025,2025-10-14,C032,Priya Gupta,North,Jaipur,Fashion,Jeans,4,1800,0.15,900,Card,Delivered
+ORD0026,2025-06-20,C053,Ishaan Sharma,North,Delhi,Home & Kitchen,Water Bottle,4,450,0.2,210,Card,Delivered
+ORD0027,2025-08-29,C014,Sana Singh,West,Mumbai,Fashion,Jeans,2,1800,0.0,900,Net Banking,Delivered
+ORD0028,2025-12-04,C030,Sana Roy,South,Bengaluru,Fashion,Sneakers,2,2400,0.1,1380,UPI,Delivered
+ORD0029,2025-10-02,C066,Diya Sharma,West,Ahmedabad,Fashion,Sneakers,3,2400,0.0,1380,Cash,Delivered
+ORD0030,2025-11-02,C034,Priya Roy,North,Delhi,Home & Kitchen,Table Lamp,4,1250,0.05,760,Cash,Delivered
+ORD0031,2025-10-23,C066,Diya Sharma,North,Jaipur,Stationery,Calculator,2,850,0.05,480,Net Banking,Delivered
+ORD0032,2025-08-09,C069,Rohan Roy,South,Chennai,Electronics,USB Drive,1,550,0.2,290,Cash,Cancelled
+ORD0033,2025-07-29,C065,Rohan Kumar,East,Bhubaneswar,Electronics,Keyboard,3,950,0.1,570,Card,Delivered
+ORD0034,2025-10-19,C049,Meera Roy,South,Hyderabad,Home & Kitchen,Storage Box,3,700,0.1,390,UPI,Delivered
+ORD0035,2025-11-07,C027,Ananya Das,West,Ahmedabad,Fashion,Sneakers,3,2400,0.1,1380,Card,Delivered
+ORD0036,2025-12-06,C011,Arjun Verma,East,Bhubaneswar,Stationery,Office Chair,5,5200,0.05,3650,Card,Delivered
+ORD0037,2025-01-24,C026,Diya Kumar,South,Bengaluru,Fashion,Jeans,2,1800,0.1,900,UPI,Delivered
+ORD0038,2025-12-23,C074,Ishaan Kumar,South,Hyderabad,Stationery,Pen Set,4,220,0.1,90,Card,Delivered
+ORD0039,2025-12-23,C055,Meera Verma,South,Bengaluru,Electronics,Wireless Mouse,5,650,0.1,360,Card,Delivered
+ORD0040,2025-09-29,C018,Ishaan Verma,West,Ahmedabad,Electronics,Headphones,5,1450,0.15,850,Net Banking,Delivered
+ORD0041,2025-09-01,C058,Ishaan Verma,South,Hyderabad,Stationery,Calculator,4,850,0.05,480,Cash,Delivered
+ORD0042,2025-05-27,C036,Priya Roy,West,Mumbai,Stationery,Office Chair,2,5200,0.05,3650,UPI,Delivered
+ORD0043,2025-03-20,C030,Sana Roy,West,Ahmedabad,Home & Kitchen,Water Bottle,2,450,0.0,210,Cash,Delivered
+ORD0044,2025-07-19,C008,Ananya Verma,South,Chennai,Stationery,Pen Set,5,220,0.2,90,Net Banking,Delivered
+ORD0045,2025-08-03,C046,Diya Das,East,Kolkata,Stationery,Notebook Pack,5,300,0.2,145,Card,Delivered
+ORD0046,2025-01-15,C035,Ishaan Sharma,West,Pune,Stationery,Office Chair,4,5200,0.05,3650,Net Banking,Delivered
+ORD0047,2025-10-31,C017,Kabir Singh,North,Jaipur,Home & Kitchen,Storage Box,5,700,0.2,390,Net Banking,Delivered
+ORD0048,2025-07-14,C024,Ishaan Roy,North,Jaipur,Home & Kitchen,Storage Box,3,700,0.0,390,Cash,Delivered
+ORD0049,2025-08-29,C054,Priya Kumar,East,Patna,Stationery,Desk Organizer,1,650,0.2,310,Cash,Delivered
+ORD0050,2025-04-13,C006,Sana Das,North,Delhi,Home & Kitchen,Mixer Grinder,1,2600,0.15,1750,Card,Delivered
+ORD0051,2025-12-25,C073,Diya Kumar,South,Chennai,Stationery,Notebook Pack,3,300,0.05,145,UPI,Delivered
+ORD0052,2025-10-22,C014,Sana Singh,North,Jaipur,Home & Kitchen,Cookware Set,4,2200,0.1,1420,Card,Cancelled
+ORD0053,2025-06-04,C032,Priya Gupta,North,Chandigarh,Electronics,USB Drive,5,550,0.0,290,UPI,Delivered
+ORD0054,2025-09-17,C055,Meera Verma,East,Patna,Fashion,Wrist Watch,3,2100,0.0,1240,Net Banking,Delivered
+ORD0055,2025-03-20,C047,Ishaan Gupta,West,Ahmedabad,Electronics,Headphones,4,1450,0.0,850,Cash,Delivered
+ORD0056,2025-05-06,C056,Diya Das,East,Kolkata,Stationery,Pen Set,1,220,0.05,90,Card,Delivered
+ORD0057,2025-01-15,C079,Meera Sharma,West,Pune,Stationery,Calculator,4,850,0.05,480,Card,Delivered
+ORD0058,2025-12-26,C044,Rohan Kumar,East,Bhubaneswar,Fashion,Sneakers,3,2400,0.15,1380,Card,Delivered
+ORD0059,2025-05-04,C053,Ishaan Sharma,West,Ahmedabad,Electronics,Bluetooth Speaker,4,1800,0.2,1120,Net Banking,Delivered
+ORD0060,2025-12-21,C038,Ishaan Das,South,Chennai,Electronics,Wireless Mouse,2,650,0.05,360,Cash,Delivered
+ORD0061,2025-10-09,C068,Ananya Verma,East,Kolkata,Stationery,Calculator,3,850,0.05,480,Cash,Delivered
+ORD0062,2025-04-09,C030,Sana Roy,North,Chandigarh,Fashion,Sneakers,3,2400,0.0,1380,Card,Delivered
+ORD0063,2025-10-29,C062,Sana Das,East,Bhubaneswar,Home & Kitchen,Water Bottle,5,450,0.15,210,UPI,Delivered
+ORD0064,2025-06-04,C030,Sana Roy,East,Patna,Home & Kitchen,Cookware Set,1,2200,0.2,1420,Cash,Delivered
+ORD0065,2025-03-06,C071,Ananya Das,East,Bhubaneswar,Electronics,Wireless Mouse,4,650,0.0,360,Cash,Delivered
+ORD0066,2025-01-27,C057,Diya Verma,East,Patna,Stationery,Pen Set,3,220,0.1,90,UPI,Delivered
+ORD0067,2025-03-18,C010,Sana Sharma,North,Delhi,Stationery,Pen Set,5,220,0.05,90,Card,Delivered
+ORD0068,2025-07-14,C054,Priya Kumar,South,Hyderabad,Electronics,USB Drive,4,550,0.1,290,Net Banking,Delivered
+ORD0069,2025-02-20,C080,Ishaan Das,North,Chandigarh,Fashion,Wrist Watch,2,2100,0.2,1240,UPI,Delivered
+ORD0070,2025-01-02,C023,Meera Kumar,North,Delhi,Home & Kitchen,Water Bottle,4,450,0.1,210,Net Banking,Delivered
+ORD0071,2025-05-25,C030,Sana Roy,East,Bhubaneswar,Fashion,Casual Shirt,4,1100,0.0,520,Cash,Delivered
+ORD0072,2025-03-18,C015,Aarav Roy,South,Hyderabad,Home & Kitchen,Storage Box,3,700,0.0,390,Card,Delivered
+ORD0073,2025-03-05,C073,Diya Kumar,East,Kolkata,Fashion,Wrist Watch,4,2100,0.2,1240,Net Banking,Delivered
+ORD0074,2025-02-11,C070,Kabir Kumar,West,Pune,Fashion,Wrist Watch,5,2100,0.0,1240,Cash,Delivered
+ORD0075,2025-10-22,C012,Arjun Das,South,Hyderabad,Fashion,Casual Shirt,5,1100,0.0,520,Cash,Returned
+ORD0076,2025-04-03,C061,Ishaan Gupta,West,Pune,Electronics,Bluetooth Speaker,5,1800,0.1,1120,Net Banking,Delivered
+ORD0077,2025-06-14,C045,Priya Verma,West,Pune,Electronics,Headphones,1,1450,0.0,850,Net Banking,Delivered
+ORD0078,2025-02-15,C071,Ananya Das,North,Jaipur,Fashion,Backpack,3,1350,0.05,740,Net Banking,Delivered
+ORD0079,2025-04-07,C060,Arjun Kumar,West,Mumbai,Electronics,USB Drive,5,550,0.05,290,Net Banking,Delivered
+ORD0080,2025-03-09,C027,Ananya Das,East,Bhubaneswar,Stationery,Notebook Pack,3,300,0.1,145,Net Banking,Delivered
+ORD0081,2025-03-23,C078,Ishaan Roy,South,Hyderabad,Electronics,Wireless Mouse,3,650,0.15,360,Net Banking,Delivered
+ORD0082,2025-11-28,C015,Aarav Roy,West,Mumbai,Electronics,Bluetooth Speaker,2,1800,0.1,1120,Cash,Cancelled
+ORD0083,2025-08-22,C062,Sana Das,West,Mumbai,Fashion,Backpack,5,1350,0.0,740,Card,Delivered
+ORD0084,2025-05-17,C054,Priya Kumar,East,Bhubaneswar,Electronics,Keyboard,1,950,0.05,570,Net Banking,Delivered
+ORD0085,2025-06-20,C069,Rohan Roy,West,Pune,Home & Kitchen,Storage Box,5,700,0.15,390,Cash,Delivered
+ORD0086,2025-07-30,C074,Ishaan Kumar,West,Mumbai,Home & Kitchen,Water Bottle,1,450,0.05,210,Net Banking,Delivered
+ORD0087,2025-09-15,C064,Meera Verma,North,Delhi,Stationery,Office Chair,5,5200,0.05,3650,Net Banking,Delivered
+ORD0088,2025-03-15,C059,Priya Gupta,North,Chandigarh,Electronics,USB Drive,4,550,0.2,290,UPI,Returned
+ORD0089,2025-02-11,C044,Rohan Kumar,West,Ahmedabad,Stationery,Desk Organizer,3,650,0.2,310,Net Banking,Delivered
+ORD0090,2025-02-05,C070,Kabir Kumar,North,Chandigarh,Fashion,Backpack,2,1350,0.2,740,Cash,Delivered
+ORD0091,2025-12-27,C056,Diya Das,North,Chandigarh,Home & Kitchen,Mixer Grinder,1,2600,0.1,1750,Cash,Delivered
+ORD0092,2025-07-03,C042,Ishaan Gupta,North,Jaipur,Electronics,Wireless Mouse,3,650,0.1,360,Net Banking,Delivered
+ORD0093,2025-07-15,C023,Meera Kumar,North,Chandigarh,Home & Kitchen,Water Bottle,5,450,0.2,210,Card,Delivered
+ORD0094,2025-12-08,C033,Ananya Sharma,West,Pune,Home & Kitchen,Storage Box,1,700,0.1,390,Card,Cancelled
+ORD0095,2025-08-06,C045,Priya Verma,East,Bhubaneswar,Electronics,Headphones,3,1450,0.1,850,Card,Delivered
+ORD0096,2025-10-20,C014,Sana Singh,South,Chennai,Stationery,Pen Set,3,220,0.15,90,Cash,Delivered
+ORD0097,2025-12-18,C036,Priya Roy,North,Chandigarh,Electronics,Headphones,1,1450,0.15,850,Cash,Delivered
+ORD0098,2025-04-08,C046,Diya Das,South,Hyderabad,Home & Kitchen,Table Lamp,5,1250,0.05,760,Card,Delivered
+ORD0099,2025-10-24,C040,Meera Singh,West,Mumbai,Electronics,Wireless Mouse,3,650,0.2,360,Cash,Delivered
+ORD0100,2025-10-04,C023,Meera Kumar,South,Bengaluru,Fashion,Backpack,3,1350,0.15,740,Cash,Delivered
+ORD0101,2025-06-23,C062,Sana Das,East,Bhubaneswar,Home & Kitchen,Cookware Set,1,2200,0.1,1420,Card,Returned
+ORD0102,2025-07-22,C072,Kabir Kumar,East,Patna,Home & Kitchen,Storage Box,1,700,0.05,390,Net Banking,Delivered
+ORD0103,2025-07-10,C075,Aarav Gupta,West,Ahmedabad,Fashion,Sneakers,1,2400,0.2,1380,UPI,Delivered
+ORD0104,2025-08-26,C029,Ishaan Roy,North,Chandigarh,Fashion,Wrist Watch,3,2100,0.2,1240,Card,Delivered
+ORD0105,2025-02-19,C039,Meera Verma,West,Mumbai,Electronics,Wireless Mouse,2,650,0.15,360,Net Banking,Delivered
+ORD0106,2025-12-02,C054,Priya Kumar,South,Chennai,Fashion,Wrist Watch,1,2100,0.1,1240,Cash,Delivered
+ORD0107,2025-05-01,C028,Ananya Kumar,West,Pune,Electronics,Keyboard,3,950,0.0,570,Cash,Returned
+ORD0108,2025-03-04,C051,Aarav Roy,East,Patna,Fashion,Casual Shirt,4,1100,0.0,520,UPI,Delivered
+ORD0109,2025-04-16,C032,Priya Gupta,South,Hyderabad,Electronics,Keyboard,1,950,0.15,570,Card,Delivered
+ORD0110,2025-03-16,C019,Priya Roy,North,Jaipur,Home & Kitchen,Cookware Set,2,2200,0.15,1420,Card,Delivered
+ORD0111,2025-05-02,C017,Kabir Singh,North,Jaipur,Electronics,Wireless Mouse,5,650,0.05,360,Cash,Delivered
+ORD0112,2025-02-02,C054,Priya Kumar,North,Chandigarh,Electronics,Bluetooth Speaker,4,1800,0.1,1120,UPI,Delivered
+ORD0113,2025-12-04,C029,Ishaan Roy,North,Chandigarh,Stationery,Calculator,5,850,0.05,480,UPI,Delivered
+ORD0114,2025-02-25,C052,Meera Das,West,Ahmedabad,Electronics,Headphones,4,1450,0.2,850,UPI,Cancelled
+ORD0115,2025-03-06,C078,Ishaan Roy,South,Bengaluru,Electronics,Keyboard,3,950,0.15,570,Cash,Delivered
+ORD0116,2025-09-16,C068,Ananya Verma,East,Kolkata,Stationery,Calculator,5,850,0.1,480,UPI,Delivered
+ORD0117,2025-06-23,C058,Ishaan Verma,South,Chennai,Home & Kitchen,Storage Box,4,700,0.1,390,UPI,Delivered
+ORD0118,2025-03-20,C041,Priya Gupta,East,Kolkata,Fashion,Backpack,4,1350,0.0,740,UPI,Delivered
+ORD0119,2025-10-12,C013,Priya Das,East,Patna,Electronics,Headphones,1,1450,0.15,850,Cash,Returned
+ORD0120,2025-01-27,C046,Diya Das,West,Ahmedabad,Electronics,Headphones,3,1450,0.15,850,UPI,Delivered
+ORD0121,2025-06-29,C062,Sana Das,South,Bengaluru,Home & Kitchen,Water Bottle,5,450,0.05,210,Cash,Delivered
+ORD0122,2025-12-03,C072,Kabir Kumar,North,Chandigarh,Home & Kitchen,Storage Box,3,700,0.0,390,Cash,Delivered
+ORD0123,2025-10-17,C001,Ananya Sharma,South,Bengaluru,Fashion,Sneakers,4,2400,0.0,1380,UPI,Delivered
+ORD0124,2025-08-21,C028,Ananya Kumar,West,Pune,Electronics,USB Drive,3,550,0.0,290,Cash,Delivered
+ORD0125,2025-01-26,C020,Meera Sharma,South,Hyderabad,Electronics,Wireless Mouse,1,650,0.05,360,Net Banking,Delivered
+ORD0126,2025-04-21,C057,Diya Verma,West,Pune,Stationery,Calculator,5,850,0.0,480,UPI,Delivered
+ORD0127,2025-04-23,C063,Sana Das,East,Patna,Fashion,Wrist Watch,4,2100,0.15,1240,Card,Delivered
+ORD0128,2025-06-17,C018,Ishaan Verma,East,Kolkata,Fashion,Jeans,1,1800,0.0,900,Net Banking,Delivered
+ORD0129,2025-10-14,C049,Meera Roy,South,Hyderabad,Home & Kitchen,Water Bottle,3,450,0.0,210,UPI,Delivered
+ORD0130,2025-10-22,C059,Priya Gupta,North,Jaipur,Stationery,Notebook Pack,4,300,0.15,145,Net Banking,Delivered
+ORD0131,2025-03-29,C052,Meera Das,North,Jaipur,Fashion,Casual Shirt,5,1100,0.1,520,Cash,Delivered
+ORD0132,2025-10-29,C014,Sana Singh,South,Chennai,Electronics,Headphones,4,1450,0.15,850,Cash,Delivered
+ORD0133,2025-09-19,C043,Ananya Kumar,South,Bengaluru,Fashion,Jeans,1,1800,0.15,900,Cash,Delivered
+ORD0134,2025-05-12,C031,Meera Kumar,North,Delhi,Fashion,Jeans,2,1800,0.0,900,UPI,Delivered
+ORD0135,2025-10-17,C060,Arjun Kumar,West,Ahmedabad,Home & Kitchen,Storage Box,5,700,0.05,390,Cash,Delivered
+ORD0136,2025-11-20,C009,Priya Kumar,West,Pune,Home & Kitchen,Storage Box,3,700,0.05,390,Cash,Delivered
+ORD0137,2025-01-30,C060,Arjun Kumar,West,Mumbai,Electronics,Keyboard,3,950,0.05,570,UPI,Delivered
+ORD0138,2025-10-20,C075,Aarav Gupta,North,Jaipur,Stationery,Pen Set,2,220,0.05,90,Card,Delivered
+ORD0139,2025-02-13,C014,Sana Singh,East,Bhubaneswar,Electronics,Headphones,5,1450,0.2,850,Card,Delivered
+ORD0140,2025-07-10,C068,Ananya Verma,South,Chennai,Stationery,Pen Set,3,220,0.1,90,Cash,Delivered
+ORD0141,2025-10-13,C009,Priya Kumar,East,Patna,Electronics,Keyboard,4,950,0.05,570,Card,Delivered
+ORD0142,2025-06-08,C075,Aarav Gupta,South,Chennai,Fashion,Casual Shirt,4,1100,0.0,520,UPI,Delivered
+ORD0143,2025-12-10,C049,Meera Roy,East,Patna,Fashion,Wrist Watch,5,2100,0.0,1240,Net Banking,Delivered
+ORD0144,2025-04-20,C047,Ishaan Gupta,East,Patna,Fashion,Casual Shirt,3,1100,0.1,520,Card,Delivered
+ORD0145,2025-10-04,C038,Ishaan Das,North,Chandigarh,Home & Kitchen,Mixer Grinder,5,2600,0.0,1750,Card,Delivered
+ORD0146,2025-11-16,C021,Ananya Das,South,Hyderabad,Stationery,Office Chair,2,5200,0.2,3650,Net Banking,Delivered
+ORD0147,2025-08-18,C057,Diya Verma,East,Bhubaneswar,Fashion,Jeans,2,1800,0.15,900,Net Banking,Delivered
+ORD0148,2025-05-25,C074,Ishaan Kumar,West,Pune,Home & Kitchen,Cookware Set,4,2200,0.15,1420,Card,Delivered
+ORD0149,2025-11-25,C018,Ishaan Verma,East,Patna,Home & Kitchen,Table Lamp,4,1250,0.05,760,UPI,Delivered
+ORD0150,2025-08-19,C011,Arjun Verma,South,Chennai,Electronics,Keyboard,5,950,0.0,570,UPI,Delivered
+ORD0151,2025-01-28,C045,Priya Verma,North,Jaipur,Home & Kitchen,Storage Box,4,700,0.15,390,Net Banking,Delivered
+ORD0152,2025-02-20,C029,Ishaan Roy,North,Jaipur,Electronics,Keyboard,3,950,0.0,570,Cash,Delivered
+ORD0153,2025-01-03,C061,Ishaan Gupta,West,Ahmedabad,Stationery,Office Chair,1,5200,0.0,3650,Card,Delivered
+ORD0154,2025-03-04,C037,Ananya Das,South,Chennai,Stationery,Notebook Pack,1,300,0.0,145,Net Banking,Delivered
+ORD0155,2025-09-21,C064,Meera Verma,North,Chandigarh,Electronics,Wireless Mouse,5,650,0.0,360,Cash,Delivered
+ORD0156,2025-10-20,C079,Meera Sharma,East,Patna,Stationery,Notebook Pack,4,300,0.0,145,UPI,Delivered
+ORD0157,2025-08-29,C068,Ananya Verma,North,Jaipur,Fashion,Casual Shirt,1,1100,0.2,520,Cash,Delivered
+ORD0158,2025-05-04,C046,Diya Das,North,Jaipur,Fashion,Casual Shirt,1,1100,0.15,520,Cash,Delivered
+ORD0159,2025-03-31,C046,Diya Das,East,Bhubaneswar,Home & Kitchen,Mixer Grinder,4,2600,0.2,1750,Card,Delivered
+ORD0160,2025-04-14,C059,Priya Gupta,North,Jaipur,Home & Kitchen,Mixer Grinder,1,2600,0.0,1750,Cash,Delivered
+ORD0161,2025-01-19,C051,Aarav Roy,West,Pune,Fashion,Wrist Watch,2,2100,0.05,1240,UPI,Delivered
+ORD0162,2025-07-24,C016,Rohan Gupta,East,Kolkata,Fashion,Sneakers,4,2400,0.1,1380,Card,Delivered
+ORD0163,2025-08-06,C048,Arjun Verma,East,Patna,Stationery,Pen Set,1,220,0.1,90,Card,Delivered
+ORD0164,2025-12-05,C014,Sana Singh,North,Jaipur,Fashion,Sneakers,3,2400,0.05,1380,Net Banking,Delivered
+ORD0165,2025-06-30,C045,Priya Verma,West,Mumbai,Home & Kitchen,Storage Box,5,700,0.1,390,UPI,Delivered
+ORD0166,2025-03-15,C047,Ishaan Gupta,South,Bengaluru,Electronics,Headphones,5,1450,0.2,850,UPI,Delivered
+ORD0167,2025-07-16,C031,Meera Kumar,East,Kolkata,Home & Kitchen,Mixer Grinder,5,2600,0.0,1750,Net Banking,Delivered
+ORD0168,2025-03-12,C057,Diya Verma,North,Chandigarh,Fashion,Sneakers,5,2400,0.05,1380,Cash,Delivered
+ORD0169,2025-09-23,C004,Ananya Gupta,South,Chennai,Home & Kitchen,Mixer Grinder,4,2600,0.15,1750,Cash,Delivered
+ORD0170,2025-09-09,C079,Meera Sharma,East,Bhubaneswar,Stationery,Office Chair,2,5200,0.0,3650,UPI,Delivered
+ORD0171,2025-06-13,C057,Diya Verma,North,Chandigarh,Stationery,Office Chair,3,5200,0.2,3650,Cash,Delivered
+ORD0172,2025-04-25,C023,Meera Kumar,East,Bhubaneswar,Fashion,Jeans,1,1800,0.0,900,Card,Delivered
+ORD0173,2025-10-10,C047,Ishaan Gupta,East,Kolkata,Stationery,Notebook Pack,2,300,0.15,145,UPI,Delivered
+ORD0174,2025-10-22,C062,Sana Das,West,Pune,Fashion,Backpack,1,1350,0.0,740,UPI,Returned
+ORD0175,2025-10-10,C067,Aarav Roy,East,Patna,Stationery,Pen Set,5,220,0.0,90,Card,Delivered
+ORD0176,2025-03-20,C008,Ananya Verma,North,Chandigarh,Stationery,Calculator,3,850,0.0,480,Card,Delivered
+ORD0177,2025-04-11,C037,Ananya Das,North,Jaipur,Fashion,Wrist Watch,5,2100,0.05,1240,Cash,Delivered
+ORD0178,2025-12-04,C022,Ananya Singh,South,Bengaluru,Electronics,USB Drive,5,550,0.2,290,Cash,Cancelled
+ORD0179,2025-10-23,C011,Arjun Verma,North,Chandigarh,Electronics,Wireless Mouse,3,650,0.2,360,Net Banking,Delivered
+ORD0180,2025-06-04,C070,Kabir Kumar,East,Bhubaneswar,Electronics,Headphones,4,1450,0.0,850,Net Banking,Delivered
+ORD0181,2025-08-14,C010,Sana Sharma,North,Delhi,Fashion,Backpack,4,1350,0.1,740,Cash,Delivered
+ORD0182,2025-03-08,C041,Priya Gupta,East,Kolkata,Home & Kitchen,Cookware Set,3,2200,0.15,1420,Cash,Delivered
+ORD0183,2025-05-07,C016,Rohan Gupta,East,Kolkata,Home & Kitchen,Storage Box,2,700,0.0,390,Net Banking,Delivered
+ORD0184,2025-06-10,C021,Ananya Das,East,Bhubaneswar,Stationery,Office Chair,2,5200,0.0,3650,Net Banking,Delivered
+ORD0185,2025-07-21,C064,Meera Verma,North,Delhi,Stationery,Desk Organizer,5,650,0.1,310,Card,Returned
+ORD0186,2025-11-02,C007,Aarav Sharma,East,Kolkata,Fashion,Casual Shirt,4,1100,0.05,520,UPI,Delivered
+ORD0187,2025-07-07,C034,Priya Roy,East,Kolkata,Stationery,Office Chair,1,5200,0.1,3650,Card,Delivered
+ORD0188,2025-09-16,C037,Ananya Das,North,Jaipur,Fashion,Wrist Watch,4,2100,0.15,1240,UPI,Delivered
+ORD0189,2025-10-13,C051,Aarav Roy,East,Kolkata,Home & Kitchen,Mixer Grinder,3,2600,0.0,1750,Net Banking,Delivered
+ORD0190,2025-06-20,C005,Arjun Sharma,South,Hyderabad,Electronics,Wireless Mouse,4,650,0.15,360,Card,Delivered
+ORD0191,2025-11-12,C041,Priya Gupta,South,Chennai,Fashion,Wrist Watch,3,2100,0.15,1240,Net Banking,Delivered
+ORD0192,2025-12-11,C003,Priya Verma,East,Kolkata,Fashion,Backpack,1,1350,0.1,740,UPI,Delivered
+ORD0193,2025-01-27,C075,Aarav Gupta,South,Hyderabad,Stationery,Desk Organizer,5,650,0.1,310,Net Banking,Delivered
+ORD0194,2025-01-10,C005,Arjun Sharma,North,Delhi,Home & Kitchen,Water Bottle,4,450,0.05,210,Net Banking,Delivered
+ORD0195,2025-02-01,C065,Rohan Kumar,West,Ahmedabad,Home & Kitchen,Storage Box,2,700,0.15,390,Cash,Delivered
+ORD0196,2025-08-24,C049,Meera Roy,East,Patna,Stationery,Calculator,5,850,0.05,480,Cash,Delivered
+ORD0197,2025-06-02,C032,Priya Gupta,East,Bhubaneswar,Stationery,Office Chair,2,5200,0.05,3650,Card,Delivered
+ORD0198,2025-05-21,C062,Sana Das,East,Bhubaneswar,Stationery,Desk Organizer,3,650,0.0,310,Net Banking,Delivered
+ORD0199,2025-05-28,C019,Priya Roy,East,Patna,Stationery,Desk Organizer,1,650,0.05,310,Cash,Cancelled
+ORD0200,2025-12-23,C026,Diya Kumar,East,Bhubaneswar,Stationery,Office Chair,3,5200,0.0,3650,Card,Delivered
+ORD0201,2025-04-30,C068,Ananya Verma,South,Hyderabad,Home & Kitchen,Mixer Grinder,1,2600,0.0,1750,Net Banking,Delivered
+ORD0202,2025-12-01,C001,Ananya Sharma,South,Chennai,Electronics,Bluetooth Speaker,4,1800,0.1,1120,Cash,Delivered
+ORD0203,2025-10-21,C008,Ananya Verma,North,Chandigarh,Fashion,Sneakers,2,2400,0.15,1380,UPI,Delivered
+ORD0204,2025-09-11,C023,Meera Kumar,North,Jaipur,Home & Kitchen,Storage Box,2,700,0.2,390,Cash,Returned
+ORD0205,2025-05-26,C039,Meera Verma,North,Jaipur,Electronics,Wireless Mouse,4,650,0.2,360,Net Banking,Delivered
+ORD0206,2025-02-27,C060,Arjun Kumar,East,Patna,Home & Kitchen,Table Lamp,3,1250,0.0,760,Cash,Delivered
+ORD0207,2025-12-12,C044,Rohan Kumar,East,Bhubaneswar,Home & Kitchen,Mixer Grinder,2,2600,0.0,1750,Net Banking,Delivered
+ORD0208,2025-12-09,C042,Ishaan Gupta,North,Jaipur,Stationery,Calculator,1,850,0.0,480,Net Banking,Returned
+ORD0209,2025-05-01,C001,Ananya Sharma,East,Kolkata,Fashion,Jeans,4,1800,0.05,900,Cash,Returned
+ORD0210,2025-12-08,C047,Ishaan Gupta,South,Bengaluru,Electronics,Keyboard,1,950,0.1,570,Net Banking,Delivered
+ORD0211,2025-04-24,C038,Ishaan Das,East,Bhubaneswar,Fashion,Casual Shirt,2,1100,0.0,520,Net Banking,Delivered
+ORD0212,2025-12-07,C071,Ananya Das,West,Ahmedabad,Fashion,Backpack,2,1350,0.0,740,UPI,Delivered
+ORD0213,2025-02-27,C047,Ishaan Gupta,North,Chandigarh,Stationery,Calculator,1,850,0.15,480,Card,Cancelled
+ORD0214,2025-12-15,C042,Ishaan Gupta,West,Mumbai,Home & Kitchen,Water Bottle,2,450,0.2,210,UPI,Delivered
+ORD0215,2025-08-01,C059,Priya Gupta,South,Hyderabad,Stationery,Notebook Pack,4,300,0.15,145,Net Banking,Delivered
+ORD0216,2025-04-22,C051,Aarav Roy,East,Patna,Fashion,Casual Shirt,5,1100,0.0,520,Cash,Delivered
+ORD0217,2025-01-17,C008,Ananya Verma,North,Jaipur,Electronics,USB Drive,3,550,0.1,290,Card,Delivered
+ORD0218,2025-07-12,C049,Meera Roy,West,Pune,Stationery,Desk Organizer,1,650,0.2,310,Card,Returned
+ORD0219,2025-03-07,C023,Meera Kumar,West,Ahmedabad,Fashion,Casual Shirt,2,1100,0.0,520,Cash,Delivered
+ORD0220,2025-05-07,C055,Meera Verma,West,Mumbai,Stationery,Calculator,4,850,0.05,480,Card,Delivered
+ORD0221,2025-04-16,C054,Priya Kumar,North,Delhi,Electronics,Wireless Mouse,1,650,0.0,360,Net Banking,Delivered
+ORD0222,2025-04-30,C006,Sana Das,West,Pune,Electronics,Bluetooth Speaker,5,1800,0.0,1120,UPI,Delivered
+ORD0223,2025-10-22,C038,Ishaan Das,South,Hyderabad,Home & Kitchen,Table Lamp,3,1250,0.15,760,Cash,Delivered
+ORD0224,2025-06-03,C019,Priya Roy,South,Chennai,Home & Kitchen,Cookware Set,3,2200,0.0,1420,Card,Delivered
+ORD0225,2025-11-26,C064,Meera Verma,North,Jaipur,Stationery,Calculator,4,850,0.15,480,Net Banking,Delivered
+ORD0226,2025-10-03,C039,Meera Verma,West,Mumbai,Stationery,Office Chair,4,5200,0.0,3650,Cash,Delivered
+ORD0227,2025-10-13,C008,Ananya Verma,West,Pune,Home & Kitchen,Storage Box,5,700,0.0,390,Cash,Delivered
+ORD0228,2025-02-17,C011,Arjun Verma,West,Pune,Home & Kitchen,Cookware Set,5,2200,0.2,1420,UPI,Delivered
+ORD0229,2025-04-07,C078,Ishaan Roy,North,Delhi,Fashion,Backpack,5,1350,0.2,740,Card,Delivered
+ORD0230,2025-04-19,C043,Ananya Kumar,East,Patna,Stationery,Office Chair,2,5200,0.2,3650,Net Banking,Delivered
+ORD0231,2025-10-10,C027,Ananya Das,West,Mumbai,Home & Kitchen,Table Lamp,3,1250,0.05,760,Cash,Delivered
+ORD0232,2025-02-20,C047,Ishaan Gupta,West,Pune,Fashion,Sneakers,4,2400,0.05,1380,Cash,Cancelled
+ORD0233,2025-03-16,C006,Sana Das,South,Hyderabad,Fashion,Backpack,1,1350,0.05,740,Net Banking,Delivered
+ORD0234,2025-07-14,C026,Diya Kumar,East,Patna,Fashion,Jeans,5,1800,0.0,900,Cash,Delivered
+ORD0235,2025-06-30,C063,Sana Das,West,Mumbai,Fashion,Backpack,2,1350,0.0,740,Net Banking,Delivered
+ORD0236,2025-12-09,C008,Ananya Verma,North,Delhi,Home & Kitchen,Table Lamp,1,1250,0.0,760,Card,Delivered
+ORD0237,2025-08-22,C002,Ishaan Verma,South,Hyderabad,Electronics,Bluetooth Speaker,3,1800,0.0,1120,Net Banking,Delivered
+ORD0238,2025-01-09,C001,Ananya Sharma,West,Mumbai,Stationery,Notebook Pack,5,300,0.2,145,Cash,Delivered
+ORD0239,2025-02-19,C056,Diya Das,South,Bengaluru,Electronics,USB Drive,5,550,0.0,290,Cash,Delivered
+ORD0240,2025-07-27,C051,Aarav Roy,North,Jaipur,Fashion,Sneakers,4,2400,0.15,1380,Card,Delivered
+ORD0241,2025-07-14,C005,Arjun Sharma,North,Jaipur,Fashion,Casual Shirt,4,1100,0.15,520,UPI,Delivered
+ORD0242,2025-06-19,C064,Meera Verma,West,Ahmedabad,Home & Kitchen,Mixer Grinder,5,2600,0.0,1750,UPI,Delivered
+ORD0243,2025-01-24,C073,Diya Kumar,West,Pune,Home & Kitchen,Water Bottle,1,450,0.2,210,UPI,Cancelled
+ORD0244,2025-03-15,C003,Priya Verma,South,Hyderabad,Home & Kitchen,Cookware Set,4,2200,0.0,1420,Card,Delivered
+ORD0245,2025-03-13,C043,Ananya Kumar,West,Ahmedabad,Stationery,Calculator,1,850,0.15,480,Cash,Delivered
+ORD0246,2025-06-24,C056,Diya Das,South,Bengaluru,Electronics,Wireless Mouse,5,650,0.15,360,Net Banking,Returned
+ORD0247,2025-04-27,C035,Ishaan Sharma,West,Pune,Fashion,Casual Shirt,3,1100,0.15,520,Net Banking,Cancelled
+ORD0248,2025-06-01,C049,Meera Roy,North,Chandigarh,Home & Kitchen,Table Lamp,2,1250,0.2,760,Cash,Delivered
+ORD0249,2025-07-04,C020,Meera Sharma,West,Pune,Home & Kitchen,Storage Box,1,700,0.0,390,Cash,Delivered
+ORD0250,2025-02-14,C035,Ishaan Sharma,North,Delhi,Stationery,Desk Organizer,2,650,0.1,310,Net Banking,Delivered
+ORD0251,2025-02-17,C012,Arjun Das,East,Bhubaneswar,Electronics,Wireless Mouse,5,650,0.15,360,Net Banking,Delivered
+ORD0252,2025-10-14,C053,Ishaan Sharma,West,Mumbai,Electronics,Keyboard,2,950,0.15,570,Net Banking,Delivered
+ORD0253,2025-09-10,C035,Ishaan Sharma,East,Kolkata,Home & Kitchen,Water Bottle,2,450,0.0,210,Cash,Delivered
+ORD0254,2025-05-09,C062,Sana Das,North,Jaipur,Stationery,Desk Organizer,2,650,0.2,310,Card,Delivered
+ORD0255,2025-07-22,C018,Ishaan Verma,East,Patna,Stationery,Notebook Pack,3,300,0.15,145,Cash,Delivered
+ORD0256,2025-06-14,C056,Diya Das,South,Chennai,Stationery,Desk Organizer,5,650,0.2,310,Cash,Delivered
+ORD0257,2025-12-22,C041,Priya Gupta,East,Bhubaneswar,Home & Kitchen,Storage Box,4,700,0.15,390,Cash,Delivered
+ORD0258,2025-10-16,C051,Aarav Roy,East,Patna,Stationery,Desk Organizer,2,650,0.15,310,Card,Returned
+ORD0259,2025-12-21,C027,Ananya Das,West,Pune,Electronics,Headphones,1,1450,0.1,850,Card,Delivered
+ORD0260,2025-08-05,C033,Ananya Sharma,South,Hyderabad,Fashion,Jeans,4,1800,0.0,900,Net Banking,Delivered
+ORD0261,2025-01-19,C065,Rohan Kumar,West,Ahmedabad,Stationery,Calculator,3,850,0.2,480,UPI,Delivered
+ORD0262,2025-11-10,C046,Diya Das,South,Hyderabad,Electronics,Bluetooth Speaker,1,1800,0.15,1120,Net Banking,Returned
+ORD0263,2025-05-13,C014,Sana Singh,North,Delhi,Fashion,Backpack,2,1350,0.15,740,Card,Delivered
+ORD0264,2025-10-29,C051,Aarav Roy,West,Ahmedabad,Stationery,Desk Organizer,5,650,0.0,310,UPI,Delivered
+ORD0265,2025-03-01,C038,Ishaan Das,West,Mumbai,Stationery,Notebook Pack,2,300,0.05,145,Net Banking,Delivered
+ORD0266,2025-02-19,C062,Sana Das,East,Kolkata,Home & Kitchen,Table Lamp,4,1250,0.2,760,Cash,Delivered
+ORD0267,2025-06-25,C006,Sana Das,North,Delhi,Electronics,Keyboard,1,950,0.2,570,Card,Delivered
+ORD0268,2025-08-07,C021,Ananya Das,East,Bhubaneswar,Home & Kitchen,Table Lamp,4,1250,0.0,760,Card,Delivered
+ORD0269,2025-11-11,C051,Aarav Roy,North,Chandigarh,Home & Kitchen,Storage Box,2,700,0.1,390,Net Banking,Delivered
+ORD0270,2025-02-02,C027,Ananya Das,East,Bhubaneswar,Electronics,Bluetooth Speaker,5,1800,0.0,1120,Card,Delivered
+ORD0271,2025-05-15,C026,Diya Kumar,West,Mumbai,Fashion,Sneakers,4,2400,0.15,1380,Cash,Returned
+ORD0272,2025-06-30,C051,Aarav Roy,North,Jaipur,Stationery,Calculator,4,850,0.15,480,Cash,Delivered
+ORD0273,2025-06-06,C041,Priya Gupta,North,Delhi,Electronics,Bluetooth Speaker,1,1800,0.0,1120,Card,Delivered
+ORD0274,2025-07-16,C077,Arjun Roy,South,Hyderabad,Stationery,Pen Set,4,220,0.0,90,Card,Delivered
+ORD0275,2025-06-11,C037,Ananya Das,South,Bengaluru,Home & Kitchen,Storage Box,4,700,0.15,390,Cash,Delivered
+ORD0276,2025-10-15,C018,Ishaan Verma,South,Chennai,Electronics,Headphones,5,1450,0.2,850,Net Banking,Delivered
+ORD0277,2025-10-17,C063,Sana Das,South,Bengaluru,Stationery,Pen Set,1,220,0.0,90,Cash,Delivered
+ORD0278,2025-10-17,C037,Ananya Das,South,Chennai,Home & Kitchen,Table Lamp,4,1250,0.15,760,UPI,Delivered
+ORD0279,2025-08-14,C047,Ishaan Gupta,North,Chandigarh,Fashion,Wrist Watch,5,2100,0.0,1240,UPI,Returned
+ORD0280,2025-06-28,C005,Arjun Sharma,West,Pune,Home & Kitchen,Cookware Set,1,2200,0.1,1420,UPI,Delivered
+ORD0281,2025-11-09,C076,Ananya Gupta,East,Bhubaneswar,Home & Kitchen,Water Bottle,4,450,0.0,210,Card,Delivered
+ORD0282,2025-05-24,C073,Diya Kumar,East,Bhubaneswar,Home & Kitchen,Mixer Grinder,5,2600,0.15,1750,Cash,Delivered
+ORD0283,2025-07-30,C035,Ishaan Sharma,North,Delhi,Fashion,Wrist Watch,1,2100,0.05,1240,Card,Delivered
+ORD0284,2025-12-13,C019,Priya Roy,East,Patna,Home & Kitchen,Water Bottle,4,450,0.1,210,Cash,Delivered
+ORD0285,2025-02-17,C058,Ishaan Verma,North,Chandigarh,Stationery,Pen Set,4,220,0.15,90,Cash,Delivered
+ORD0286,2025-02-17,C042,Ishaan Gupta,North,Chandigarh,Stationery,Pen Set,4,220,0.2,90,Cash,Delivered
+ORD0287,2025-04-19,C051,Aarav Roy,South,Chennai,Electronics,USB Drive,4,550,0.05,290,Cash,Delivered
+ORD0288,2025-09-06,C074,Ishaan Kumar,South,Hyderabad,Fashion,Wrist Watch,3,2100,0.2,1240,UPI,Delivered
+ORD0289,2025-08-14,C003,Priya Verma,North,Delhi,Electronics,Headphones,4,1450,0.0,850,Net Banking,Returned
+ORD0290,2025-02-17,C039,Meera Verma,South,Chennai,Home & Kitchen,Water Bottle,3,450,0.05,210,Card,Delivered
+ORD0291,2025-12-02,C040,Meera Singh,South,Chennai,Electronics,Headphones,1,1450,0.2,850,Card,Delivered
+ORD0292,2025-12-15,C017,Kabir Singh,South,Hyderabad,Stationery,Notebook Pack,4,300,0.0,145,Cash,Delivered
+ORD0293,2025-04-28,C017,Kabir Singh,West,Mumbai,Electronics,Headphones,4,1450,0.0,850,UPI,Delivered
+ORD0294,2025-07-15,C048,Arjun Verma,East,Patna,Electronics,Keyboard,2,950,0.2,570,Card,Returned
+ORD0295,2025-11-29,C073,Diya Kumar,North,Chandigarh,Electronics,USB Drive,2,550,0.1,290,Card,Delivered
+ORD0296,2025-02-14,C079,Meera Sharma,West,Mumbai,Home & Kitchen,Storage Box,1,700,0.0,390,Net Banking,Delivered
+ORD0297,2025-05-22,C041,Priya Gupta,South,Bengaluru,Fashion,Backpack,1,1350,0.0,740,Cash,Delivered
+ORD0298,2025-07-20,C027,Ananya Das,South,Hyderabad,Electronics,Keyboard,3,950,0.2,570,Card,Delivered
+ORD0299,2025-11-23,C015,Aarav Roy,South,Chennai,Stationery,Pen Set,5,220,0.0,90,UPI,Delivered
+ORD0300,2025-08-04,C017,Kabir Singh,West,Ahmedabad,Fashion,Sneakers,3,2400,0.15,1380,Net Banking,Delivered
