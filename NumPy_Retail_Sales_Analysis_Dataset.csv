@@ -1,0 +1,181 @@
+Order_ID,Order_Date,Product,Category,Region,Units_Sold,Unit_Price_INR,Discount_Percent,Customer_Age,Payment_Method
+ORD0001,2026-03-30,Mouse,Accessories,West,6,900,0,18,Net Banking
+ORD0002,2026-01-02,Headphones,Accessories,West,7,2500,0,19,Cash
+ORD0003,2026-11-05,Tablet,Electronics,West,2,22000,0,27,UPI
+ORD0004,2026-01-06,Monitor,Electronics,East,7,12000,10,56,UPI
+ORD0005,2026-07-04,Laptop,Electronics,North,1,55000,10,37,UPI
+ORD0006,2026-11-28,Smartwatch,Wearables,West,4,6500,5,48,UPI
+ORD0007,2026-07-12,Mouse,Accessories,West,4,900,5,35,Card
+ORD0008,2026-07-15,Mouse,Accessories,West,3,900,10,25,Cash
+ORD0009,2026-05-10,Smartphone,Electronics,East,1,28000,15,33,Cash
+ORD0010,2026-02-12,Headphones,Accessories,North,6,2500,15,21,Net Banking
+ORD0011,2026-07-11,Headphones,Accessories,East,3,2500,0,51,Cash
+ORD0012,2026-10-27,Smartwatch,Wearables,South,5,6500,0,25,Cash
+ORD0013,2026-01-31,Monitor,Electronics,West,3,12000,5,34,UPI
+ORD0014,2026-10-22,Tablet,Electronics,South,3,22000,5,60,UPI
+ORD0015,2026-05-19,Headphones,Accessories,South,7,2500,10,43,Card
+ORD0016,2026-06-29,Smartphone,Electronics,North,1,28000,10,37,Net Banking
+ORD0017,2026-02-25,Keyboard,Accessories,West,6,1800,0,41,UPI
+ORD0018,2026-07-27,Laptop,Electronics,West,6,55000,5,51,Card
+ORD0019,2026-03-02,Tablet,Electronics,North,3,22000,10,28,Card
+ORD0020,2026-04-02,Monitor,Electronics,South,2,12000,0,45,UPI
+ORD0021,2026-08-30,Mouse,Accessories,South,1,900,15,55,UPI
+ORD0022,2026-01-17,Headphones,Accessories,South,7,2500,0,42,Net Banking
+ORD0023,2026-05-30,Smartwatch,Wearables,West,7,6500,20,37,Card
+ORD0024,2026-07-18,Tablet,Electronics,North,2,22000,0,24,UPI
+ORD0025,2026-02-14,Mouse,Accessories,South,1,900,15,28,Net Banking
+ORD0026,2026-04-09,Smartphone,Electronics,North,1,28000,20,58,UPI
+ORD0027,2026-04-25,Keyboard,Accessories,North,1,1800,20,41,Net Banking
+ORD0028,2026-08-10,Laptop,Electronics,West,6,55000,15,30,UPI
+ORD0029,2026-11-23,Smartphone,Electronics,West,7,28000,15,35,Card
+ORD0030,2026-10-07,Monitor,Electronics,North,2,12000,10,42,UPI
+ORD0031,2026-03-05,Mouse,Accessories,East,6,900,15,41,UPI
+ORD0032,2026-01-07,Smartwatch,Wearables,North,2,6500,0,48,Net Banking
+ORD0033,2026-01-18,Headphones,Accessories,North,3,2500,10,29,UPI
+ORD0034,2026-07-18,Headphones,Accessories,South,5,2500,10,45,UPI
+ORD0035,2026-02-22,Keyboard,Accessories,North,6,1800,15,37,UPI
+ORD0036,2026-03-19,Smartphone,Electronics,South,7,28000,10,58,Cash
+ORD0037,2026-10-11,Smartphone,Electronics,West,1,28000,5,24,Cash
+ORD0038,2026-10-19,Keyboard,Accessories,East,2,1800,10,24,Net Banking
+ORD0039,2026-10-08,Smartphone,Electronics,East,2,28000,5,37,UPI
+ORD0040,2026-03-26,Monitor,Electronics,South,3,12000,0,39,UPI
+ORD0041,2026-07-26,Headphones,Accessories,North,7,2500,10,47,UPI
+ORD0042,2026-07-23,Tablet,Electronics,North,6,22000,10,35,Card
+ORD0043,2026-03-03,Mouse,Accessories,South,3,900,5,57,Net Banking
+ORD0044,2026-07-04,Headphones,Accessories,North,7,2500,5,38,Cash
+ORD0045,2026-06-25,Tablet,Electronics,West,4,22000,5,23,Card
+ORD0046,2026-05-13,Mouse,Accessories,West,4,900,5,23,UPI
+ORD0047,2026-09-09,Headphones,Accessories,West,4,2500,5,59,Net Banking
+ORD0048,2026-08-15,Smartphone,Electronics,East,2,28000,10,23,Card
+ORD0049,2026-06-27,Monitor,Electronics,East,7,12000,5,58,UPI
+ORD0050,2026-08-31,Smartphone,Electronics,East,1,28000,20,29,UPI
+ORD0051,2026-09-12,Smartphone,Electronics,South,2,28000,20,22,UPI
+ORD0052,2026-07-09,Laptop,Electronics,East,2,55000,10,31,UPI
+ORD0053,2026-03-31,Mouse,Accessories,West,2,900,5,44,UPI
+ORD0054,2026-09-11,Monitor,Electronics,West,1,12000,10,36,Card
+ORD0055,2026-08-28,Mouse,Accessories,East,1,900,15,51,Card
+ORD0056,2026-11-25,Mouse,Accessories,North,5,900,10,44,UPI
+ORD0057,2026-02-20,Headphones,Accessories,East,7,2500,15,35,UPI
+ORD0058,2026-05-21,Keyboard,Accessories,South,1,1800,10,45,Net Banking
+ORD0059,2026-11-05,Smartphone,Electronics,East,3,28000,10,59,Cash
+ORD0060,2026-06-21,Laptop,Electronics,East,4,55000,5,35,Card
+ORD0061,2026-11-11,Monitor,Electronics,West,7,12000,15,24,UPI
+ORD0062,2026-01-05,Keyboard,Accessories,South,5,1800,5,35,Net Banking
+ORD0063,2026-01-12,Keyboard,Accessories,West,6,1800,10,54,UPI
+ORD0064,2026-09-23,Mouse,Accessories,West,5,900,15,27,UPI
+ORD0065,2026-04-30,Monitor,Electronics,South,3,12000,0,58,Net Banking
+ORD0066,2026-06-23,Keyboard,Accessories,South,2,1800,10,43,Card
+ORD0067,2026-05-23,Keyboard,Accessories,East,7,1800,0,43,Cash
+ORD0068,2026-05-17,Headphones,Accessories,West,6,2500,15,31,Card
+ORD0069,2026-11-10,Laptop,Electronics,East,1,55000,0,57,Card
+ORD0070,2026-02-01,Headphones,Accessories,West,6,2500,20,19,UPI
+ORD0071,2026-09-15,Smartphone,Electronics,South,1,28000,0,30,UPI
+ORD0072,2026-10-25,Headphones,Accessories,East,6,2500,20,35,UPI
+ORD0073,2026-08-08,Tablet,Electronics,South,6,22000,15,38,UPI
+ORD0074,2026-05-12,Smartphone,Electronics,West,1,28000,10,38,Net Banking
+ORD0075,2026-02-23,Laptop,Electronics,South,4,55000,15,24,UPI
+ORD0076,2026-08-16,Smartphone,Electronics,East,1,28000,15,27,Card
+ORD0077,2026-06-06,Smartphone,Electronics,North,4,28000,20,22,Cash
+ORD0078,2026-02-19,Monitor,Electronics,West,7,12000,5,42,Cash
+ORD0079,2026-05-01,Keyboard,Accessories,South,1,1800,10,33,UPI
+ORD0080,2026-11-18,Mouse,Accessories,South,3,900,0,42,Card
+ORD0081,2026-03-30,Monitor,Electronics,East,7,12000,10,43,Net Banking
+ORD0082,2026-03-01,Headphones,Accessories,South,3,2500,0,48,Card
+ORD0083,2026-08-16,Mouse,Accessories,West,1,900,10,41,Cash
+ORD0084,2026-03-08,Smartphone,Electronics,East,4,28000,10,45,Net Banking
+ORD0085,2026-11-04,Laptop,Electronics,East,4,55000,10,43,Cash
+ORD0086,2026-10-14,Laptop,Electronics,North,5,55000,10,46,UPI
+ORD0087,2026-11-25,Mouse,Accessories,North,3,900,15,44,Card
+ORD0088,2026-11-01,Keyboard,Accessories,South,7,1800,15,31,UPI
+ORD0089,2026-03-23,Smartphone,Electronics,West,4,28000,10,28,Card
+ORD0090,2026-03-12,Keyboard,Accessories,West,3,1800,10,51,Net Banking
+ORD0091,2026-04-25,Smartphone,Electronics,East,7,28000,20,32,Card
+ORD0092,2026-06-06,Monitor,Electronics,East,7,12000,0,41,UPI
+ORD0093,2026-10-21,Headphones,Accessories,South,4,2500,0,26,UPI
+ORD0094,2026-09-02,Headphones,Accessories,North,1,2500,0,36,Net Banking
+ORD0095,2026-08-04,Headphones,Accessories,North,5,2500,10,40,UPI
+ORD0096,2026-10-21,Monitor,Electronics,South,4,12000,10,44,UPI
+ORD0097,2026-08-04,Headphones,Accessories,South,2,2500,15,40,UPI
+ORD0098,2026-05-07,Laptop,Electronics,North,5,55000,10,33,UPI
+ORD0099,2026-05-18,Laptop,Electronics,South,6,55000,5,59,Card
+ORD0100,2026-06-22,Smartwatch,Wearables,North,1,6500,15,40,Card
+ORD0101,2026-01-30,Tablet,Electronics,East,6,22000,15,52,UPI
+ORD0102,2026-09-05,Monitor,Electronics,West,1,12000,5,49,UPI
+ORD0103,2026-08-07,Smartphone,Electronics,East,6,28000,5,42,UPI
+ORD0104,2026-09-02,Smartwatch,Wearables,South,3,6500,5,56,UPI
+ORD0105,2026-06-28,Mouse,Accessories,South,1,900,0,23,UPI
+ORD0106,2026-09-19,Mouse,Accessories,South,7,900,0,57,Card
+ORD0107,2026-11-14,Headphones,Accessories,North,2,2500,20,54,UPI
+ORD0108,2026-07-10,Smartphone,Electronics,East,5,28000,10,39,UPI
+ORD0109,2026-05-29,Laptop,Electronics,East,2,55000,5,49,UPI
+ORD0110,2026-02-04,Tablet,Electronics,North,7,22000,15,40,UPI
+ORD0111,2026-09-18,Headphones,Accessories,South,6,2500,10,29,UPI
+ORD0112,2026-10-29,Smartphone,Electronics,South,6,28000,20,52,UPI
+ORD0113,2026-08-22,Headphones,Accessories,North,4,2500,15,28,Net Banking
+ORD0114,2026-10-17,Keyboard,Accessories,East,4,1800,10,31,UPI
+ORD0115,2026-10-15,Smartphone,Electronics,East,5,28000,5,40,Card
+ORD0116,2026-09-24,Tablet,Electronics,East,6,22000,20,54,Card
+ORD0117,2026-06-17,Mouse,Accessories,East,6,900,15,34,UPI
+ORD0118,2026-02-03,Mouse,Accessories,West,1,900,20,39,UPI
+ORD0119,2026-01-02,Headphones,Accessories,West,5,2500,0,19,Cash
+ORD0120,2026-03-10,Monitor,Electronics,East,1,12000,15,22,Cash
+ORD0121,2026-05-24,Monitor,Electronics,West,3,12000,10,20,UPI
+ORD0122,2026-09-06,Monitor,Electronics,South,6,12000,0,21,UPI
+ORD0123,2026-06-02,Laptop,Electronics,West,2,55000,10,55,UPI
+ORD0124,2026-01-08,Headphones,Accessories,West,6,2500,10,54,Card
+ORD0125,2026-03-12,Laptop,Electronics,East,4,55000,0,53,Card
+ORD0126,2026-11-24,Keyboard,Accessories,West,2,1800,10,20,UPI
+ORD0127,2026-11-26,Headphones,Accessories,East,3,2500,15,21,UPI
+ORD0128,2026-05-06,Smartphone,Electronics,East,4,28000,5,30,Net Banking
+ORD0129,2026-09-26,Laptop,Electronics,South,6,55000,10,42,UPI
+ORD0130,2026-08-29,Monitor,Electronics,West,5,12000,10,32,Card
+ORD0131,2026-11-08,Smartphone,Electronics,East,7,28000,5,38,Cash
+ORD0132,2026-10-24,Smartwatch,Wearables,West,7,6500,20,25,UPI
+ORD0133,2026-07-29,Monitor,Electronics,South,6,12000,15,49,UPI
+ORD0134,2026-05-12,Headphones,Accessories,West,5,2500,0,31,UPI
+ORD0135,2026-07-29,Monitor,Electronics,North,3,12000,20,20,Net Banking
+ORD0136,2026-04-17,Laptop,Electronics,North,3,55000,15,49,UPI
+ORD0137,2026-04-27,Smartwatch,Wearables,East,1,6500,5,56,UPI
+ORD0138,2026-07-23,Keyboard,Accessories,East,3,1800,15,18,UPI
+ORD0139,2026-07-10,Mouse,Accessories,West,7,900,0,36,UPI
+ORD0140,2026-07-14,Laptop,Electronics,South,3,55000,20,53,Card
+ORD0141,2026-05-09,Keyboard,Accessories,East,1,1800,10,48,UPI
+ORD0142,2026-05-17,Keyboard,Accessories,East,5,1800,10,54,Card
+ORD0143,2026-01-04,Smartwatch,Wearables,West,7,6500,0,35,Card
+ORD0144,2026-07-20,Keyboard,Accessories,East,7,1800,15,34,Cash
+ORD0145,2026-07-12,Keyboard,Accessories,South,2,1800,0,48,UPI
+ORD0146,2026-11-09,Smartphone,Electronics,West,4,28000,5,24,Net Banking
+ORD0147,2026-06-18,Headphones,Accessories,North,4,2500,0,28,Card
+ORD0148,2026-06-06,Keyboard,Accessories,West,2,1800,15,43,UPI
+ORD0149,2026-01-23,Headphones,Accessories,North,2,2500,0,46,Cash
+ORD0150,2026-03-07,Laptop,Electronics,South,2,55000,20,23,Net Banking
+ORD0151,2026-04-23,Tablet,Electronics,West,7,22000,10,39,UPI
+ORD0152,2026-05-06,Tablet,Electronics,East,6,22000,0,33,Net Banking
+ORD0153,2026-05-02,Smartphone,Electronics,West,6,28000,0,39,Card
+ORD0154,2026-05-12,Keyboard,Accessories,East,6,1800,0,59,Card
+ORD0155,2026-09-14,Laptop,Electronics,East,7,55000,10,21,Net Banking
+ORD0156,2026-02-13,Monitor,Electronics,South,1,12000,15,60,UPI
+ORD0157,2026-04-21,Smartphone,Electronics,North,7,28000,5,37,Cash
+ORD0158,2026-02-24,Monitor,Electronics,North,1,12000,15,51,UPI
+ORD0159,2026-04-13,Mouse,Accessories,South,4,900,0,36,Cash
+ORD0160,2026-08-17,Mouse,Accessories,North,5,900,15,31,Card
+ORD0161,2026-01-16,Laptop,Electronics,East,3,55000,20,51,UPI
+ORD0162,2026-04-24,Tablet,Electronics,West,2,22000,15,47,UPI
+ORD0163,2026-01-08,Smartphone,Electronics,West,2,28000,10,24,UPI
+ORD0164,2026-11-15,Laptop,Electronics,South,6,55000,15,48,UPI
+ORD0165,2026-08-31,Keyboard,Accessories,West,3,1800,0,50,UPI
+ORD0166,2026-03-23,Headphones,Accessories,West,3,2500,5,34,UPI
+ORD0167,2026-03-08,Tablet,Electronics,West,7,22000,0,57,UPI
+ORD0168,2026-02-03,Mouse,Accessories,South,2,900,10,45,UPI
+ORD0169,2026-06-07,Headphones,Accessories,South,7,2500,15,32,Cash
+ORD0170,2026-09-09,Smartwatch,Wearables,West,7,6500,10,18,Cash
+ORD0171,2026-07-15,Smartphone,Electronics,North,5,28000,15,47,Cash
+ORD0172,2026-10-22,Keyboard,Accessories,South,2,1800,0,26,UPI
+ORD0173,2026-04-25,Smartphone,Electronics,North,2,28000,15,50,Net Banking
+ORD0174,2026-04-03,Smartwatch,Wearables,West,2,6500,0,40,Card
+ORD0175,2026-06-09,Smartphone,Electronics,East,5,28000,5,38,UPI
+ORD0176,2026-03-09,Laptop,Electronics,North,2,55000,15,25,UPI
+ORD0177,2026-11-22,Headphones,Accessories,North,4,2500,20,48,Card
+ORD0178,2026-03-04,Smartwatch,Wearables,East,1,6500,10,25,UPI
+ORD0179,2026-06-09,Tablet,Electronics,East,4,22000,0,35,Card
+ORD0180,2026-06-24,Mouse,Accessories,West,1,900,10,53,Net Banking
